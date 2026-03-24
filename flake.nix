@@ -27,6 +27,7 @@
 
           # Libaries
           ncurses
+          boost
           openssl
 
         ];

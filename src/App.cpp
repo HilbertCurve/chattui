@@ -3,7 +3,9 @@
 #include <ncurses.h>
 #include <panel.h>
 
-App::App() {
+App::App()
+{
+    // Initialize curses
     initscr();
 };
 
@@ -12,6 +14,7 @@ void App::update() {
 
 };
 
-App::~App() {
+App::~App()
+{
     endwin();
 };
